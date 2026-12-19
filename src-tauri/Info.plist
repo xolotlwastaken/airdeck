@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>NSCameraUsageDescription</key><string>AirDeck reads your webcam on-device to detect hand gestures. Video never leaves your Mac.</string>
+<key>NSAppleEventsUsageDescription</key><string>AirDeck checks the active application to switch gesture profiles, adjusts local audio volume, and controls windows (listing, focusing, moving, and launching apps) in Window Mode.</string>
+<key>LSUIElement</key><true/>
+</dict></plist>
